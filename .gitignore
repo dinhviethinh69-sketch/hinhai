@@ -1,0 +1,51 @@
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.*
+*.env
+keys.env
+*.pem
+*.key
+
+# Local tool installations, virtualenvs & caches
+.uv-cache/
+python-tools/
+apps/
+agent-skills/
+TOOL/
+__MACOSX/
+.repair-backups/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node dependencies & build artifacts
+node_modules/
+node_modules-*/
+dist/
+build/
+.vite/
+*.log
+
+# Large media & render outputs (keep repo lightweight)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.7z
+*.zip
+*.tar.gz
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
